@@ -1,0 +1,104 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500&family=Spectral:wght@0,400;0,500&display=swap">
+<style>
+  body { margin:0; background:#FCFBF7; color:#3F3B32;
+    font-family:"Spectral", Georgia, "Times New Roman", serif; }
+  * { box-sizing:border-box; }
+  h1,h2,h3 { font-family:"Newsreader", Georgia, serif; font-weight:400; margin:0; }
+  a { color:#9A5A38; text-decoration:none; }
+  .mono { font-family:ui-monospace,"SF Mono",Menlo,monospace; font-size:11px;
+    letter-spacing:.09em; text-transform:uppercase; color:#8F8A7C; }
+  .txt { font-size:14px; line-height:1.6; color:#6A655A; margin:0; }
+  .link { color:#9A5A38; font-size:13px; border-bottom:1px solid rgba(154,90,56,.4); }
+  .term { display:flex; flex-direction:column; gap:8px; padding:22px 0; border-top:1px solid #C9C3B4; }
+  .term h3 { font-family:'Newsreader',serif; font-size:23px; color:#2C2921; }
+  .def { font-family:'Spectral',serif; font-size:16px; line-height:1.62; color:#3F3B32; margin:0; max-width:60ch; }
+  .meta { display:flex; gap:16px; flex-wrap:wrap; align-items:center; }
+</style>
+</helmet>
+
+<div style="width:1360px;">
+
+  <!-- NAV -->
+  <div style="display:flex; align-items:center; justify-content:space-between; padding:20px 44px; border-bottom:1px solid #C9C3B4;">
+    <span style="font-family:'Newsreader',serif; font-size:20px; letter-spacing:.14em; text-transform:uppercase; color:#2C2921;">Sakina</span>
+    <div style="display:flex; gap:22px; font-size:13px; color:#6A655A;">
+      <span>South African Stories</span><span>American Stories</span><span>Timeline</span><span style="color:#2C2921; border-bottom:1px solid #2C2921;">Glossary</span><span>About</span>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <div style="padding:56px 44px 28px; display:flex; flex-direction:column; gap:18px;">
+    <span class="mono">Glossary</span>
+    <div style="font-family:'Newsreader',serif; font-weight:300; font-size:42px; line-height:1.07; color:#2C2921;">Key terms</div>
+    <p class="txt" style="max-width:64ch;">Each term is defined once here and linked wherever it appears in a story or on the timeline.</p>
+  </div>
+
+  <!-- A-Z -->
+  <div style="padding:0 44px 24px; display:flex; gap:10px; flex-wrap:wrap;">
+    <span class="mono" style="color:#2C2921;">A</span><span class="mono">B</span><span class="mono" style="color:#C9C3B4;">C</span><span class="mono" style="color:#C9C3B4;">D</span><span class="mono" style="color:#C9C3B4;">E</span><span class="mono" style="color:#C9C3B4;">F</span><span class="mono" style="color:#2C2921;">G</span><span class="mono" style="color:#C9C3B4;">H</span><span class="mono" style="color:#C9C3B4;">I</span><span class="mono" style="color:#2C2921;">J</span><span class="mono">&#8230;</span><span class="mono" style="color:#2C2921;">P</span><span class="mono" style="color:#2C2921;">R</span><span class="mono" style="color:#2C2921;">S</span>
+  </div>
+
+  <!-- ENTRIES -->
+  <div style="padding:0 44px 64px; display:grid; grid-template-columns:1fr 1fr; gap:0 56px;">
+
+    <div style="display:flex; flex-direction:column;">
+      <div class="term" style="border-top:1px solid #2C2921;">
+        <h3>Apartheid</h3>
+        <p class="def">A system of institutionalised racial segregation and white-minority rule enforced by law in South Africa from 1948 until the early 1990s.</p>
+        <div class="meta"><span class="mono">appears in [n] stories</span><a href="#" class="link">Group Areas Act</a><a href="#" class="link">Pass laws</a></div>
+      </div>
+      <div class="term">
+        <h3>Bantustan</h3>
+        <p class="def">One of ten territories designated by the apartheid government as nominal &#8220;homelands&#8221; for Black South Africans, used to strip them of South African citizenship.</p>
+        <div class="meta"><span class="mono">appears in [n] stories</span></div>
+      </div>
+      <div class="term">
+        <h3>Great Migration</h3>
+        <p class="def">The movement of about six million Black Americans from the rural South to cities in the North, Midwest, and West between roughly 1916 and 1970.</p>
+        <div class="meta"><span class="mono">appears in [n] stories</span></div>
+      </div>
+      <div class="term">
+        <h3>Group Areas Act</h3>
+        <p class="def">A 1950 South African law that divided urban areas into zones reserved for a single racial group, forcing the removal of families classified as Black, Coloured, or Indian.</p>
+        <div class="meta"><span class="mono">appears in [n] stories</span><a href="#" class="link">Forced removals</a></div>
+      </div>
+    </div>
+
+    <div style="display:flex; flex-direction:column;">
+      <div class="term" style="border-top:1px solid #2C2921;">
+        <h3>Jim Crow</h3>
+        <p class="def">State and local laws in the United States South, from the 1870s to the 1960s, that mandated racial segregation in schools, transport, and public life.</p>
+        <div class="meta"><span class="mono">appears in [n] stories</span><a href="#" class="link">Redlining</a></div>
+      </div>
+      <div class="term">
+        <h3>Pass laws</h3>
+        <p class="def">South African laws that required Black people to carry documents controlling where they could live, work, and travel. [Definition to be reviewed.]</p>
+        <div class="meta"><span class="mono">appears in [n] stories</span></div>
+      </div>
+      <div class="term">
+        <h3>Redlining</h3>
+        <p class="def">The mid-20th-century United States practice of denying mortgages, insurance, and investment to neighbourhoods mapped as risky because Black residents lived there.</p>
+        <div class="meta"><span class="mono">appears in [n] stories</span><a href="#" class="link">Great Migration</a></div>
+      </div>
+      <div class="term">
+        <h3>Sharpeville</h3>
+        <p class="def">A township in Gauteng where, in 1960, police killed 69 people at a demonstration against pass laws. [Definition to be reviewed.]</p>
+        <div class="meta"><span class="mono">appears in [n] stories</span><a href="#" class="link">On the timeline &#8594;</a></div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+</x-dc>
+</body>
+</html>

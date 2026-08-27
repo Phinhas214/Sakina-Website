@@ -1,0 +1,102 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,400&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap">
+<style>
+  body { margin:0; background:#FCFBF7; color:#3F3B32;
+    font-family:"Spectral", Georgia, "Times New Roman", serif; }
+  * { box-sizing:border-box; }
+  h1,h2,h3 { font-family:"Newsreader", Georgia, serif; font-weight:400; margin:0; }
+  a { color:#9A5A38; text-decoration:none; }
+  .mono { font-family:ui-monospace,"SF Mono",Menlo,monospace; font-size:11px;
+    letter-spacing:.09em; text-transform:uppercase; color:#8F8A7C; }
+  .img { border:1px solid #C9C3B4; background-color:#ECE8DD; color:#8F8A7C;
+    background-image:
+      linear-gradient(to bottom right, transparent 49.6%, #C9C3B4 49.6%, #C9C3B4 50.4%, transparent 50.4%),
+      linear-gradient(to bottom left, transparent 49.6%, #C9C3B4 49.6%, #C9C3B4 50.4%, transparent 50.4%);
+    display:flex; align-items:center; justify-content:center; }
+  .txt { font-size:14px; line-height:1.6; color:#6A655A; margin:0; }
+  .link { color:#9A5A38; font-size:13px; border-bottom:1px solid rgba(154,90,56,.4); }
+</style>
+</helmet>
+
+<div style="width:1360px;">
+
+  <!-- NAV -->
+  <div style="display:flex; align-items:center; justify-content:space-between; padding:20px 44px; border-bottom:1px solid #C9C3B4;">
+    <span style="font-family:'Newsreader',serif; font-size:20px; letter-spacing:.14em; text-transform:uppercase; color:#2C2921;">Sakina</span>
+    <div style="display:flex; gap:22px; font-size:13px; color:#6A655A;">
+      <span>South African Stories</span><span>American Stories</span><span>Timeline</span><span>Glossary</span><span>About</span>
+    </div>
+  </div>
+
+  <!-- BREADCRUMB + TITLE -->
+  <div style="padding:44px 44px 28px; display:flex; flex-direction:column; gap:16px;">
+    <span class="mono">South African Stories &#8250; Story title</span>
+    <h1 style="font-family:'Newsreader',serif; font-weight:300; font-size:44px; line-height:1.08; color:#2C2921; max-width:22ch;">The week the trucks came</h1>
+    <span style="font-size:14px; color:#6A655A;">[Name] &#183; [Town], Eastern Cape &#183; interviewed [year]</span>
+  </div>
+
+  <!-- BODY GRID -->
+  <div style="padding:0 44px 56px; display:grid; grid-template-columns:1fr 320px; gap:48px; align-items:start;">
+
+    <!-- MAIN COLUMN -->
+    <div style="display:flex; flex-direction:column; gap:28px;">
+      <div class="img" style="aspect-ratio:16/9;">Video &#8212; embedded player (YouTube / Vimeo, unlisted)</div>
+
+      <div style="display:flex; flex-direction:column; gap:18px; max-width:62ch;">
+        <span class="mono">About this interview</span>
+        <p style="margin:0; font-family:'Spectral',serif; font-size:18px; line-height:1.65; color:#3F3B32;">
+          Longer blurb &#8212; two to four short paragraphs placing the account: who is speaking, what happened, why it sits in this archive. Speaker&#8217;s words come first; the note stays brief. [Drafted from the transcript, reviewed with the speaker.]
+        </p>
+        <blockquote style="margin:0; padding-left:20px; border-left:2px solid #9A5A38; font-family:'Newsreader',serif; font-style:italic; font-size:22px; line-height:1.4; color:#2C2921;">
+          A short pulled quote from the interview sits here.
+        </blockquote>
+        <p style="margin:0; font-family:'Spectral',serif; font-size:18px; line-height:1.65; color:#3F3B32;">
+          Second paragraph of the blurb. Placeholder text.
+        </p>
+      </div>
+    </div>
+
+    <!-- SIDEBAR -->
+    <div style="display:flex; flex-direction:column; gap:24px; border-left:1px solid #C9C3B4; padding-left:28px;">
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <span class="mono">Location</span>
+        <div class="img" style="height:150px;">mini map &#183; approximate</div>
+        <span class="txt">[Town], Eastern Cape</span>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <span class="mono">Region</span>
+        <span class="txt">Eastern Cape</span>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <span class="mono">Related terms</span>
+        <div style="display:flex; flex-direction:column; gap:6px;">
+          <a href="#" class="link">Group Areas Act</a>
+          <a href="#" class="link">Forced removals</a>
+          <a href="#" class="link">Pass laws</a>
+        </div>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <span class="mono">On the timeline</span>
+        <a href="#" class="link">1955 &#183; Congress of the People &#8594;</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- PREV / NEXT -->
+  <div style="padding:28px 44px; border-top:1px solid #C9C3B4; display:flex; justify-content:space-between;">
+    <a href="#" class="link">&#8592; Previous story</a>
+    <a href="#" class="link">Next story &#8594;</a>
+  </div>
+
+</div>
+</x-dc>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500&family=Spectral:wght@0,400;0,500&display=swap">
+<style>
+  body { margin:0; background:#FCFBF7; color:#3F3B32;
+    font-family:"Spectral", Georgia, "Times New Roman", serif; }
+  * { box-sizing:border-box; }
+  h1,h2,h3 { font-family:"Newsreader", Georgia, serif; font-weight:400; margin:0; }
+  a { color:#9A5A38; text-decoration:none; }
+  .mono { font-family:ui-monospace,"SF Mono",Menlo,monospace; font-size:11px;
+    letter-spacing:.09em; text-transform:uppercase; color:#8F8A7C; }
+  .img { border:1px solid #C9C3B4; background-color:#ECE8DD; color:#8F8A7C;
+    background-image:
+      linear-gradient(to bottom right, transparent 49.6%, #C9C3B4 49.6%, #C9C3B4 50.4%, transparent 50.4%),
+      linear-gradient(to bottom left, transparent 49.6%, #C9C3B4 49.6%, #C9C3B4 50.4%, transparent 50.4%);
+    display:flex; align-items:center; justify-content:center; }
+  .txt { font-size:14px; line-height:1.6; color:#6A655A; margin:0; }
+  .h-xl { font-family:"Newsreader",serif; font-weight:300; font-size:42px; line-height:1.07; color:#2C2921; }
+  .link { color:#9A5A38; font-size:13px; border-bottom:1px solid rgba(154,90,56,.4); }
+  .pill { border:1px solid #C9C3B4; background:#F5F2EA; padding:7px 14px; font-size:12px; color:#6A655A; }
+  .pill-on { border:1px solid #2C2921; background:#2C2921; padding:7px 14px; font-size:12px; color:#FCFBF7; }
+</style>
+</helmet>
+
+<div style="width:1360px;">
+
+  <!-- NAV -->
+  <div style="display:flex; align-items:center; justify-content:space-between; padding:20px 44px; border-bottom:1px solid #C9C3B4;">
+    <span style="font-family:'Newsreader',serif; font-size:20px; letter-spacing:.14em; text-transform:uppercase; color:#2C2921;">Sakina</span>
+    <div style="display:flex; gap:22px; font-size:13px; color:#6A655A;">
+      <span style="color:#2C2921; border-bottom:1px solid #2C2921;">South African Stories</span><span>American Stories</span><span>Timeline</span><span>Glossary</span><span>About</span>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <div style="padding:56px 44px 32px; display:flex; flex-direction:column; gap:18px;">
+    <span class="mono">South African Stories</span>
+    <div class="h-xl" style="max-width:24ch;">The stories, and where they were told</div>
+    <p class="txt" style="max-width:64ch;">Short intro paragraph &#8212; what these interviews have in common, how to move through them. [Drafted with Sakina.]</p>
+    <span class="mono">[n] interviews &#183; [regions] regions</span>
+  </div>
+
+  <!-- MAP -->
+  <div style="padding:0 44px 28px;">
+    <div class="img" style="height:400px; flex-direction:column; gap:8px;">
+      <span class="mono">Map &#8212; approximate areas only</span>
+      <span class="txt" style="color:#8F8A7C;">Markers cluster by region. Selecting a marker filters the list below.</span>
+    </div>
+  </div>
+
+  <!-- FILTERS -->
+  <div style="padding:0 44px 28px; display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
+    <span class="mono" style="margin-right:6px;">Region</span>
+    <span class="pill-on">All</span>
+    <span class="pill">Eastern Cape</span>
+    <span class="pill">Gauteng</span>
+    <span class="pill">Western Cape</span>
+    <span class="pill">KwaZulu-Natal</span>
+  </div>
+
+  <!-- GRID -->
+  <div style="padding:0 44px 64px;">
+    <div style="display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:28px 24px;">
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <div class="img" style="height:300px;">image 4:5</div>
+        <span class="mono" style="color:#2E6A63;">[Town], Eastern Cape</span>
+        <span style="font-family:'Newsreader',serif; font-size:20px; color:#2C2921;">Story title</span>
+        <p class="txt">Two lines describing the interview and what it covers. Placeholder.</p>
+        <a href="#" class="link">Watch the interview &#8594;</a>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <div class="img" style="height:300px;">image 4:5</div>
+        <span class="mono" style="color:#2E6A63;">[Town], Gauteng</span>
+        <span style="font-family:'Newsreader',serif; font-size:20px; color:#2C2921;">Story title</span>
+        <p class="txt">Two lines describing the interview and what it covers. Placeholder.</p>
+        <a href="#" class="link">Watch the interview &#8594;</a>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <div class="img" style="height:300px;">image 4:5</div>
+        <span class="mono" style="color:#2E6A63;">[Town], Western Cape</span>
+        <span style="font-family:'Newsreader',serif; font-size:20px; color:#2C2921;">Story title</span>
+        <p class="txt">Two lines describing the interview and what it covers. Placeholder.</p>
+        <a href="#" class="link">Watch the interview &#8594;</a>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <div class="img" style="height:300px;">image 4:5</div>
+        <span class="mono" style="color:#2E6A63;">[Town], Eastern Cape</span>
+        <span style="font-family:'Newsreader',serif; font-size:20px; color:#2C2921;">Story title</span>
+        <p class="txt">Two lines describing the interview and what it covers. Placeholder.</p>
+        <a href="#" class="link">Watch the interview &#8594;</a>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <div class="img" style="height:300px;">image 4:5</div>
+        <span class="mono" style="color:#2E6A63;">[Town], KwaZulu-Natal</span>
+        <span style="font-family:'Newsreader',serif; font-size:20px; color:#2C2921;">Story title</span>
+        <p class="txt">Two lines describing the interview and what it covers. Placeholder.</p>
+        <a href="#" class="link">Watch the interview &#8594;</a>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <div class="img" style="height:300px;">image 4:5</div>
+        <span class="mono" style="color:#2E6A63;">[Town], Gauteng</span>
+        <span style="font-family:'Newsreader',serif; font-size:20px; color:#2C2921;">Story title</span>
+        <p class="txt">Two lines describing the interview and what it covers. Placeholder.</p>
+        <a href="#" class="link">Watch the interview &#8594;</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+</x-dc>
+</body>
+</html>

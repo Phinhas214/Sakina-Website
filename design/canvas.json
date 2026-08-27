@@ -1,0 +1,16 @@
+{
+  "artboards": [
+    { "file": "Main.dc.html", "x": 0, "y": 0, "w": 900, "h": 1900, "title": "Style tile" },
+    { "file": "Landing.dc.html", "x": 1040, "y": 0, "w": 1360, "h": 3100, "title": "Landing (wireframe)" },
+    { "file": "StoriesIndex.dc.html", "x": 2500, "y": 0, "w": 1360, "h": 2100, "title": "South African Stories (wireframe)" },
+    { "file": "StoryDetail.dc.html", "x": 3960, "y": 0, "w": 1360, "h": 1700, "title": "Story detail (wireframe)" },
+    { "file": "Timeline.dc.html", "x": 1040, "y": 3280, "w": 1360, "h": 2600, "title": "Historical timeline (wireframe)" },
+    { "file": "Glossary.dc.html", "x": 2500, "y": 3280, "w": 1360, "h": 1600, "title": "Glossary (wireframe)" }
+  ],
+  "annotations": [
+    { "id": "n-system", "x": 0, "y": -150, "w": 300, "text": "Start here. The style tile fixes colour, type, and the story card. Clay = United States material, teal = South African material." },
+    { "id": "n-wires", "x": 1040, "y": -150, "w": 380, "text": "Wireframes: grey = layout and structure only. Crossed boxes are images or media. One accent marks links and buttons. Copy in [brackets] is a placeholder for Sakina." },
+    { "id": "n-timeline", "x": 1040, "y": 3140, "w": 360, "text": "One spine, two columns. 1955 and 1960 deliberately pair a US and a South African event on the same line." }
+  ],
+  "launch": { "view": "canvas" }
+}

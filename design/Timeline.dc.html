@@ -1,0 +1,148 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500&family=Spectral:wght@0,400;0,500&display=swap">
+<style>
+  body { margin:0; background:#FCFBF7; color:#3F3B32;
+    font-family:"Spectral", Georgia, "Times New Roman", serif; }
+  * { box-sizing:border-box; }
+  h1,h2,h3 { font-family:"Newsreader", Georgia, serif; font-weight:400; margin:0; }
+  a { color:#9A5A38; text-decoration:none; }
+  .mono { font-family:ui-monospace,"SF Mono",Menlo,monospace; font-size:11px;
+    letter-spacing:.09em; text-transform:uppercase; color:#8F8A7C; }
+  .txt { font-size:14px; line-height:1.6; color:#6A655A; margin:0; }
+  .row { position:relative; display:grid; grid-template-columns:1fr 96px 1fr; align-items:center; }
+  .node { display:flex; flex-direction:column; align-items:center; gap:6px; background:#FCFBF7; padding:10px 0; z-index:1; }
+  .dot { width:13px; height:13px; border-radius:50%; background:#2C2921; }
+  .card { display:flex; flex-direction:column; gap:7px; max-width:440px; background:#FBF9F3;
+    border:1px solid #C9C3B4; padding:16px 18px; }
+  .card h3 { font-family:'Newsreader',serif; font-size:20px; line-height:1.15; color:#2C2921; }
+  .us  { border-top:2px solid #9A5A38; }
+  .sa  { border-top:2px solid #2E6A63; }
+</style>
+</helmet>
+
+<div style="width:1360px;">
+
+  <!-- NAV -->
+  <div style="display:flex; align-items:center; justify-content:space-between; padding:20px 44px; border-bottom:1px solid #C9C3B4;">
+    <span style="font-family:'Newsreader',serif; font-size:20px; letter-spacing:.14em; text-transform:uppercase; color:#2C2921;">Sakina</span>
+    <div style="display:flex; gap:22px; font-size:13px; color:#6A655A;">
+      <span>South African Stories</span><span>American Stories</span><span style="color:#2C2921; border-bottom:1px solid #2C2921;">Timeline</span><span>Glossary</span><span>About</span>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <div style="padding:56px 44px 8px; display:flex; flex-direction:column; gap:18px;">
+    <span class="mono">Timeline</span>
+    <div style="font-family:'Newsreader',serif; font-weight:300; font-size:42px; line-height:1.07; color:#2C2921; max-width:22ch;">A shared timeline</div>
+    <p class="txt" style="max-width:64ch;">Events in the United States and South Africa, read side by side &#8212; to hold the two histories together and to place the interviews in them.</p>
+    <div style="display:flex; gap:28px; align-items:center;">
+      <span style="display:flex; gap:8px; align-items:center;"><span style="width:14px; height:2px; background:#9A5A38; display:inline-block;"></span><span class="mono" style="color:#9A5A38;">United States &#183; left</span></span>
+      <span style="display:flex; gap:8px; align-items:center;"><span style="width:14px; height:2px; background:#2E6A63; display:inline-block;"></span><span class="mono" style="color:#2E6A63;">South Africa &#183; right</span></span>
+    </div>
+  </div>
+
+  <!-- SPINE -->
+  <div style="position:relative; padding:32px 44px 64px;">
+    <div style="position:absolute; left:50%; top:0; bottom:0; width:1px; background:#C9C3B4;"></div>
+    <div style="display:flex; flex-direction:column; gap:12px;">
+
+      <div class="row">
+        <div></div>
+        <div class="node"><div class="dot"></div><span class="mono">1948</span></div>
+        <div style="display:flex; justify-content:flex-start; padding-left:24px;">
+          <div class="card sa"><h3>National Party comes to power</h3><p class="txt">Apartheid becomes state policy; racial classification and segregation are written into law.</p></div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div></div>
+        <div class="node"><div class="dot"></div><span class="mono">1950</span></div>
+        <div style="display:flex; justify-content:flex-start; padding-left:24px;">
+          <div class="card sa"><h3>Group Areas Act</h3><p class="txt">Urban areas are divided by race, beginning decades of forced removals.</p><span class="mono" style="color:#2E6A63;">3 linked stories</span></div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div style="display:flex; justify-content:flex-end; padding-right:24px;">
+          <div class="card us"><h3>Montgomery bus boycott</h3><p class="txt">A 381-day boycott of segregated city buses in Alabama.</p><span class="mono" style="color:#9A5A38;">2 linked stories</span></div>
+        </div>
+        <div class="node"><div class="dot"></div><span class="mono">1955</span></div>
+        <div style="display:flex; justify-content:flex-start; padding-left:24px;">
+          <div class="card sa"><h3>Freedom Charter, Kliptown</h3><p class="txt">The Congress of the People adopts a statement of core demands.</p></div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div style="display:flex; justify-content:flex-end; padding-right:24px;">
+          <div class="card us"><h3>Greensboro sit-ins</h3><p class="txt">Student sit-ins at segregated lunch counters spread across the South.</p></div>
+        </div>
+        <div class="node"><div class="dot"></div><span class="mono">1960</span></div>
+        <div style="display:flex; justify-content:flex-start; padding-left:24px;">
+          <div class="card sa"><h3>Sharpeville massacre</h3><p class="txt">Police kill 69 people at a protest against pass laws.</p><span class="mono" style="color:#2E6A63;">1 linked story</span></div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div style="display:flex; justify-content:flex-end; padding-right:24px;">
+          <div class="card us"><h3>March on Washington</h3><p class="txt">A quarter of a million people march for jobs and freedom.</p></div>
+        </div>
+        <div class="node"><div class="dot"></div><span class="mono">1963</span></div>
+        <div></div>
+      </div>
+
+      <div class="row">
+        <div style="display:flex; justify-content:flex-end; padding-right:24px;">
+          <div class="card us"><h3>Civil Rights Act</h3><p class="txt">Outlaws discrimination in public accommodations and employment.</p></div>
+        </div>
+        <div class="node"><div class="dot"></div><span class="mono">1964</span></div>
+        <div></div>
+      </div>
+
+      <div class="row">
+        <div style="display:flex; justify-content:flex-end; padding-right:24px;">
+          <div class="card us"><h3>Voting Rights Act &#183; Selma</h3><p class="txt">Marches from Selma to Montgomery precede a federal voting-rights law.</p><span class="mono" style="color:#9A5A38;">2 linked stories</span></div>
+        </div>
+        <div class="node"><div class="dot"></div><span class="mono">1965</span></div>
+        <div></div>
+      </div>
+
+      <div class="row">
+        <div style="display:flex; justify-content:flex-end; padding-right:24px;">
+          <div class="card us"><h3>Black Panther Party founded</h3><p class="txt">Formed in Oakland, California, around community programmes and self-defence.</p></div>
+        </div>
+        <div class="node"><div class="dot"></div><span class="mono">1966</span></div>
+        <div></div>
+      </div>
+
+      <div class="row">
+        <div></div>
+        <div class="node"><div class="dot"></div><span class="mono">1976</span></div>
+        <div style="display:flex; justify-content:flex-start; padding-left:24px;">
+          <div class="card sa"><h3>Soweto uprising</h3><p class="txt">Students protest against Afrikaans-language instruction; hundreds are killed.</p></div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div></div>
+        <div class="node"><div class="dot"></div><span class="mono">1990</span></div>
+        <div style="display:flex; justify-content:flex-start; padding-left:24px;">
+          <div class="card sa"><h3>Mandela released</h3><p class="txt">Political organisations are unbanned; negotiations to end apartheid begin.</p></div>
+        </div>
+      </div>
+
+    </div>
+    <p class="txt" style="margin-top:32px; text-align:center;">Where a story connects to an event, it is linked from that card.</p>
+  </div>
+
+</div>
+</x-dc>
+</body>
+</html>

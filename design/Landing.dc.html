@@ -1,0 +1,186 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500&family=Spectral:wght@0,400;0,500&display=swap">
+<style>
+  body { margin:0; background:#FCFBF7; color:#3F3B32;
+    font-family:"Spectral", Georgia, "Times New Roman", serif; }
+  * { box-sizing:border-box; }
+  h1,h2,h3 { font-family:"Newsreader", Georgia, serif; font-weight:400; margin:0; }
+  a { color:#9A5A38; text-decoration:none; }
+  .mono { font-family:ui-monospace,"SF Mono",Menlo,monospace; font-size:11px;
+    letter-spacing:.09em; text-transform:uppercase; color:#8F8A7C; }
+  .img { border:1px solid #C9C3B4; background-color:#ECE8DD; color:#8F8A7C;
+    background-image:
+      linear-gradient(to bottom right, transparent 49.6%, #C9C3B4 49.6%, #C9C3B4 50.4%, transparent 50.4%),
+      linear-gradient(to bottom left, transparent 49.6%, #C9C3B4 49.6%, #C9C3B4 50.4%, transparent 50.4%);
+    display:flex; align-items:center; justify-content:center; }
+  .txt { font-size:14px; line-height:1.6; color:#6A655A; margin:0; }
+  .h-xl { font-family:"Newsreader",serif; font-weight:300; font-size:44px; line-height:1.07; color:#2C2921; }
+  .h-lg { font-family:"Newsreader",serif; font-weight:400; font-size:26px; line-height:1.15; color:#2C2921; }
+  .btn { display:inline-flex; align-items:center; gap:8px; padding:12px 20px;
+    border:1px solid #2C2921; background:#2C2921; color:#FCFBF7;
+    font-size:12px; letter-spacing:.07em; text-transform:uppercase; }
+  .btn-o { display:inline-flex; align-items:center; gap:8px; padding:12px 20px;
+    border:1px solid #2C2921; color:#2C2921;
+    font-size:12px; letter-spacing:.07em; text-transform:uppercase; }
+  .link { color:#9A5A38; font-size:13px; border-bottom:1px solid rgba(154,90,56,.4); }
+  .sec { padding:56px 44px; border-top:1px solid #C9C3B4; }
+</style>
+</helmet>
+
+<div style="width:1360px;">
+
+  <!-- NAV -->
+  <div style="display:flex; align-items:center; justify-content:space-between; padding:20px 44px; border-bottom:1px solid #C9C3B4;">
+    <span style="font-family:'Newsreader',serif; font-size:20px; letter-spacing:.14em; text-transform:uppercase; color:#2C2921;">Sakina</span>
+    <div style="display:flex; gap:22px; font-size:13px; color:#6A655A;">
+      <span>South African Stories</span><span>American Stories</span><span>Timeline</span><span>Glossary</span><span>About</span>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <div style="padding:72px 44px; display:grid; grid-template-columns:1.15fr 1fr; gap:48px; align-items:center;">
+    <div style="display:flex; flex-direction:column; gap:22px;">
+      <span class="mono">The archive</span>
+      <div class="h-xl">An archive of Black women&#8217;s stories, gathered across America and South Africa &#8212; told in their own voices, held in a shared history.</div>
+      <p class="txt" style="max-width:52ch;">One line on the problem this solves: [why the archive exists, who it is for, what a visitor can do here]. To be written with Sakina.</p>
+      <div style="display:flex; gap:14px; align-items:center; flex-wrap:wrap;">
+        <span class="btn">Enter the archive &#8594;</span>
+        <span class="btn-o">About the project</span>
+      </div>
+    </div>
+    <div class="img" style="height:460px;">image &#183; full-bleed portrait or landscape</div>
+  </div>
+
+  <!-- MISSION -->
+  <div class="sec" style="display:flex; flex-direction:column; gap:16px; align-items:flex-start;">
+    <span class="mono">What this is</span>
+    <p style="margin:0; max-width:70ch; font-family:'Newsreader',serif; font-size:22px; line-height:1.4; color:#2C2921;">
+      Two or three sentences on the project&#8217;s purpose and how the stories were gathered. Placeholder &#8212; drafted with Sakina.
+    </p>
+    <a href="#" class="link">Read about the project &#8594;</a>
+  </div>
+
+  <!-- TWO ENTRIES -->
+  <div class="sec">
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:28px;">
+      <div style="display:flex; flex-direction:column; gap:14px;">
+        <div class="img" style="height:280px;">image</div>
+        <div class="h-lg">South African Stories</div>
+        <p class="txt">Interviews from [regions] &#8212; each with video, a short blurb, and a place on the map.</p>
+        <span class="mono">[n] interviews</span>
+        <a href="#" class="link">Enter &#8594;</a>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:14px;">
+        <div class="img" style="height:280px;">image</div>
+        <div class="h-lg">American Stories</div>
+        <p class="txt">Interviews from [regions] &#8212; each with video and a short blurb.</p>
+        <span class="mono">[n] interviews</span>
+        <a href="#" class="link">Enter &#8594;</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- TIMELINE TEASER -->
+  <div class="sec" style="display:flex; flex-direction:column; gap:24px;">
+    <div style="display:flex; justify-content:space-between; align-items:baseline;">
+      <div class="h-lg">A shared timeline</div>
+      <a href="#" class="link">See the full timeline &#8594;</a>
+    </div>
+    <div style="position:relative; display:flex; justify-content:space-between; align-items:center; padding:44px 8px;">
+      <div style="position:absolute; left:0; right:0; top:50%; height:1px; background:#C9C3B4;"></div>
+      <div style="position:relative; display:flex; flex-direction:column; align-items:center; gap:6px;">
+        <span class="mono" style="color:#9A5A38;">US &#183; 1955</span>
+        <div style="width:11px; height:11px; border-radius:50%; background:#2C2921;"></div>
+      </div>
+      <div style="position:relative; display:flex; flex-direction:column; align-items:center; gap:6px;">
+        <div style="width:11px; height:11px; border-radius:50%; background:#2C2921;"></div>
+        <span class="mono" style="color:#2E6A63;">SA &#183; 1960</span>
+      </div>
+      <div style="position:relative; display:flex; flex-direction:column; align-items:center; gap:6px;">
+        <span class="mono" style="color:#9A5A38;">US &#183; 1964</span>
+        <div style="width:11px; height:11px; border-radius:50%; background:#2C2921;"></div>
+      </div>
+      <div style="position:relative; display:flex; flex-direction:column; align-items:center; gap:6px;">
+        <div style="width:11px; height:11px; border-radius:50%; background:#2C2921;"></div>
+        <span class="mono" style="color:#2E6A63;">SA &#183; 1976</span>
+      </div>
+      <div style="position:relative; display:flex; flex-direction:column; align-items:center; gap:6px;">
+        <span class="mono" style="color:#9A5A38;">US &#183; 1966</span>
+        <div style="width:11px; height:11px; border-radius:50%; background:#2C2921;"></div>
+      </div>
+    </div>
+    <p class="txt">United States above the line, South Africa below. Story markers sit on the events they connect to.</p>
+  </div>
+
+  <!-- FEATURED STORIES -->
+  <div class="sec" style="display:flex; flex-direction:column; gap:24px;">
+    <div class="h-lg">From the archive</div>
+    <div style="display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:24px;">
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <div class="img" style="height:230px;">image 4:5</div>
+        <span class="mono" style="color:#2E6A63;">South African Stories</span>
+        <span style="font-family:'Newsreader',serif; font-size:19px; color:#2C2921;">Story title</span>
+        <p class="txt">One line describing the interview.</p>
+        <a href="#" class="link">Watch &#8594;</a>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <div class="img" style="height:230px;">image 4:5</div>
+        <span class="mono" style="color:#9A5A38;">American Stories</span>
+        <span style="font-family:'Newsreader',serif; font-size:19px; color:#2C2921;">Story title</span>
+        <p class="txt">One line describing the interview.</p>
+        <a href="#" class="link">Watch &#8594;</a>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <div class="img" style="height:230px;">image 4:5</div>
+        <span class="mono" style="color:#2E6A63;">South African Stories</span>
+        <span style="font-family:'Newsreader',serif; font-size:19px; color:#2C2921;">Story title</span>
+        <p class="txt">One line describing the interview.</p>
+        <a href="#" class="link">Watch &#8594;</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- GLOSSARY TEASER -->
+  <div class="sec" style="display:flex; flex-direction:column; gap:18px;">
+    <div style="display:flex; justify-content:space-between; align-items:baseline;">
+      <div class="h-lg">Glossary</div>
+      <a href="#" class="link">Open the glossary &#8594;</a>
+    </div>
+    <p class="txt" style="max-width:60ch;">Key terms are defined once and linked wherever they appear in a story.</p>
+    <div style="display:flex; gap:12px; flex-wrap:wrap;">
+      <span style="border:1px solid #C9C3B4; background:#F5F2EA; padding:7px 14px; font-size:12px; color:#6A655A;">Apartheid</span>
+      <span style="border:1px solid #C9C3B4; background:#F5F2EA; padding:7px 14px; font-size:12px; color:#6A655A;">Group Areas Act</span>
+      <span style="border:1px solid #C9C3B4; background:#F5F2EA; padding:7px 14px; font-size:12px; color:#6A655A;">Redlining</span>
+      <span style="border:1px solid #C9C3B4; background:#F5F2EA; padding:7px 14px; font-size:12px; color:#6A655A;">Great Migration</span>
+      <span style="border:1px solid #C9C3B4; background:#F5F2EA; padding:7px 14px; font-size:12px; color:#6A655A;">Pass laws</span>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div style="padding:48px 44px; border-top:1px solid #C9C3B4; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:24px;">
+    <div style="display:flex; flex-direction:column; gap:8px;">
+      <span class="mono">About</span>
+      <p class="txt">Short description of the project and the person behind it.</p>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:8px;">
+      <span class="mono">Credits &amp; consent</span>
+      <p class="txt">A note on how the stories were gathered and how they may be used. [To be written.]</p>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:8px;">
+      <span class="mono">Contact</span>
+      <p class="txt">[email / institution]</p>
+    </div>
+  </div>
+
+</div>
+</x-dc>
+</body>
+</html>

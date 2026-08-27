@@ -1,0 +1,8 @@
+.label {
+  font-family: var(--font-text);
+  font-weight: 500;
+  font-size: var(--text-label);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  line-height: 1.3;
+}

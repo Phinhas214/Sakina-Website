@@ -1,0 +1,202 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,400&family=Spectral:ital,wght@0,300;0,400;0,500;1,400&display=swap">
+<style>
+  body { margin:0; background:#F5F2EA; color:#22201B;
+    font-family:"Spectral", Georgia, "Times New Roman", serif; }
+  * { box-sizing:border-box; }
+  h1,h2,h3 { font-family:"Newsreader", Georgia, serif; font-weight:400; margin:0; }
+  a { color:#9A5A38; text-decoration:none; border-bottom:1px solid rgba(154,90,56,.35); }
+  a:hover { color:#6F3F29; border-bottom-color:#6F3F29; }
+  .label { font-family:"Spectral", Georgia, serif; font-weight:500; font-size:12px;
+    letter-spacing:.14em; text-transform:uppercase; color:#6C6658; }
+</style>
+</helmet>
+
+<div style="width:880px; padding:56px 56px 76px; display:flex; flex-direction:column; gap:52px;">
+
+  <div style="display:flex; flex-direction:column; gap:12px;">
+    <div class="label">Sakina — Design language</div>
+    <h1 style="font-size:52px; font-weight:300; line-height:1.04; letter-spacing:-0.01em;">Style tile</h1>
+    <p style="margin:0; max-width:46ch; font-size:17px; line-height:1.62; color:#4B473D;">
+      A quiet, editorial system for an archive of Black women&#8217;s stories across America and South Africa. Paper ground, one serif voice, two earth accents, wide margins.
+    </p>
+  </div>
+
+  <div style="height:1px; background:#DED8C9;"></div>
+
+  <!-- PALETTE -->
+  <div style="display:flex; flex-direction:column; gap:20px;">
+    <div class="label">Colour</div>
+    <div style="display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:18px;">
+
+      <div style="display:flex; flex-direction:column; gap:8px;">
+        <div style="height:88px; background:#22201B; border:1px solid #DED8C9;"></div>
+        <div style="display:flex; flex-direction:column; gap:3px;">
+          <span style="font-size:13px;">Ink</span>
+          <span class="label" style="font-size:11px;">#22201B &#183; text</span>
+        </div>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:8px;">
+        <div style="height:88px; background:#6C6658; border:1px solid #DED8C9;"></div>
+        <div style="display:flex; flex-direction:column; gap:3px;">
+          <span style="font-size:13px;">Slate</span>
+          <span class="label" style="font-size:11px;">#6C6658 &#183; captions</span>
+        </div>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:8px;">
+        <div style="height:88px; background:#DED8C9; border:1px solid #CFC8B6;"></div>
+        <div style="display:flex; flex-direction:column; gap:3px;">
+          <span style="font-size:13px;">Line</span>
+          <span class="label" style="font-size:11px;">#DED8C9 &#183; rules</span>
+        </div>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:8px;">
+        <div style="height:88px; background:#F5F2EA; border:1px solid #DED8C9;"></div>
+        <div style="display:flex; flex-direction:column; gap:3px;">
+          <span style="font-size:13px;">Paper</span>
+          <span class="label" style="font-size:11px;">#F5F2EA &#183; page</span>
+        </div>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:8px;">
+        <div style="height:88px; background:#FBF9F3; border:1px solid #DED8C9;"></div>
+        <div style="display:flex; flex-direction:column; gap:3px;">
+          <span style="font-size:13px;">Card</span>
+          <span class="label" style="font-size:11px;">#FBF9F3 &#183; surfaces</span>
+        </div>
+      </div>
+
+      <div></div>
+
+      <div style="display:flex; flex-direction:column; gap:8px;">
+        <div style="height:88px; background:#9A5A38; border:1px solid #DED8C9;"></div>
+        <div style="display:flex; flex-direction:column; gap:3px;">
+          <span style="font-size:13px;">Clay</span>
+          <span class="label" style="font-size:11px;">#9A5A38 &#183; United States</span>
+        </div>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:8px;">
+        <div style="height:88px; background:#2E6A63; border:1px solid #DED8C9;"></div>
+        <div style="display:flex; flex-direction:column; gap:3px;">
+          <span style="font-size:13px;">Teal</span>
+          <span class="label" style="font-size:11px;">#2E6A63 &#183; South Africa</span>
+        </div>
+      </div>
+
+      <div></div>
+    </div>
+    <p style="margin:0; font-size:14px; line-height:1.6; color:#6C6658; max-width:56ch;">
+      Accents carry meaning: clay marks United States material, teal marks South African material. They never appear together on the same element.
+    </p>
+  </div>
+
+  <div style="height:1px; background:#DED8C9;"></div>
+
+  <!-- TYPE -->
+  <div style="display:flex; flex-direction:column; gap:26px;">
+    <div class="label">Typography &#183; Newsreader (display) + Spectral (text)</div>
+
+    <div style="display:flex; flex-direction:column; gap:6px;">
+      <span class="label" style="font-size:11px;">Newsreader 300 &#183; 52 / 1.04</span>
+      <span style="font-family:'Newsreader',serif; font-weight:300; font-size:52px; line-height:1.04; letter-spacing:-0.01em; color:#22201B;">Their names, kept</span>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:6px;">
+      <span class="label" style="font-size:11px;">Newsreader 400 &#183; 34 / 1.1</span>
+      <span style="font-family:'Newsreader',serif; font-weight:400; font-size:34px; line-height:1.1; color:#22201B;">South African Stories</span>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:6px;">
+      <span class="label" style="font-size:11px;">Newsreader 500 &#183; 22 / 1.15</span>
+      <span style="font-family:'Newsreader',serif; font-weight:500; font-size:22px; line-height:1.15; color:#22201B;">The week the trucks came</span>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:6px;">
+      <span class="label" style="font-size:11px;">Spectral 400 &#183; 18 / 1.62 &#183; body</span>
+      <p style="margin:0; max-width:60ch; font-family:'Spectral',serif; font-size:18px; line-height:1.62; color:#3F3B32;">
+        The archive holds interviews gathered over several years. Each entry keeps the speaker&#8217;s own words first, with a short note to place the account in its time and country.
+      </p>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:6px;">
+      <span class="label" style="font-size:11px;">Spectral 500 &#183; 12 &#183; tracked caps &#183; label</span>
+      <span class="label">South African Stories</span>
+    </div>
+  </div>
+
+  <div style="height:1px; background:#DED8C9;"></div>
+
+  <!-- STORY CARD -->
+  <div style="display:flex; flex-direction:column; gap:18px;">
+    <div class="label">Story card</div>
+    <div style="width:380px; display:flex; flex-direction:column; gap:14px; background:#FBF9F3; border:1px solid #DED8C9; padding:16px;">
+      <div style="aspect-ratio:4/5; background:#D8CFBE; display:flex; align-items:flex-end; padding:12px;">
+        <span style="font-style:italic; font-size:12px; color:#6C6658;">photograph</span>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:9px;">
+        <span class="label" style="color:#2E6A63;">South African Stories</span>
+        <h3 style="font-size:25px; line-height:1.12;">The week the trucks came</h3>
+        <span style="font-size:13px; color:#6C6658;">[Name] &#183; [Town], Eastern Cape &#183; interviewed [year]</span>
+        <p style="margin:0; font-size:16px; line-height:1.6; color:#3F3B32;">
+          She was nineteen when the removals reached her street. She retraces the last days in [neighbourhood] &#8212; the furniture on the pavement, the neighbours who scattered, the church that held the baptism register for thirty years.
+        </p>
+        <a href="#" style="font-size:14px;">Watch the interview &#8594;</a>
+      </div>
+    </div>
+  </div>
+
+  <div style="height:1px; background:#DED8C9;"></div>
+
+  <!-- BUTTONS + LINKS -->
+  <div style="display:flex; flex-direction:column; gap:18px;">
+    <div class="label">Buttons &amp; links</div>
+    <div style="display:flex; gap:16px; align-items:center; flex-wrap:wrap;">
+      <button type="button" style="font-family:'Spectral',serif; padding:13px 22px; border:1px solid #22201B; background:#22201B; color:#F5F2EA; font-size:13px; letter-spacing:.06em; text-transform:uppercase; cursor:pointer;">Enter the archive</button>
+      <button type="button" style="font-family:'Spectral',serif; padding:13px 22px; border:1px solid #22201B; background:transparent; color:#22201B; font-size:13px; letter-spacing:.06em; text-transform:uppercase; cursor:pointer;">About the project</button>
+      <a href="#" style="font-size:14px;">Read a story &#8594;</a>
+    </div>
+  </div>
+
+  <div style="height:1px; background:#DED8C9;"></div>
+
+  <!-- TIMELINE ROW -->
+  <div style="display:flex; flex-direction:column; gap:18px;">
+    <div class="label">Timeline row</div>
+    <div style="position:relative; display:grid; grid-template-columns:1fr auto 1fr; align-items:center;">
+      <div style="position:absolute; left:0; right:0; top:50%; height:1px; background:#DED8C9;"></div>
+
+      <div style="text-align:right; padding-right:24px; display:flex; flex-direction:column; gap:5px;">
+        <span class="label" style="color:#9A5A38;">United States</span>
+        <span style="font-family:'Newsreader',serif; font-size:20px; color:#22201B;">Montgomery bus boycott</span>
+        <span style="font-size:13px; color:#6C6658;">2 linked stories</span>
+      </div>
+
+      <div style="position:relative; background:#F5F2EA; padding:8px 16px; display:flex; flex-direction:column; align-items:center; gap:6px;">
+        <div style="width:13px; height:13px; border-radius:50%; background:#22201B;"></div>
+        <span style="font-size:13px; color:#6C6658;">1955</span>
+      </div>
+
+      <div style="text-align:left; padding-left:24px; display:flex; flex-direction:column; gap:5px;">
+        <span class="label" style="color:#2E6A63;">South Africa</span>
+        <span style="font-family:'Newsreader',serif; font-size:20px; color:#22201B;">Congress of the People, Kliptown</span>
+        <span style="font-size:13px; color:#6C6658;">1 linked story</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+</x-dc>
+</body>
+</html>

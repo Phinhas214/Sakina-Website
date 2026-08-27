@@ -1,0 +1,31 @@
+.timeline {
+  position: relative;
+}
+
+.spine {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 1px;
+  background: var(--color-line);
+  transform: translateX(-50%);
+}
+
+.rows {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
+
+@media (max-width: 600px) {
+  .spine {
+    left: 6px;
+    transform: none;
+  }
+
+  .rows {
+    gap: var(--space-xl);
+  }
+}
