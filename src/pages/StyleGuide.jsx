@@ -1,18 +1,16 @@
 import { Label, Button, StoryCard, Timeline, TimelineRow } from "../components";
-import styles from "./StyleGuide.module.css";
+import styles from "../styles/StyleGuide.module.css";
 
 const SWATCHES = [
-  { name: "Ink", value: "#22201b", role: "text", token: "--color-ink" },
-  { name: "Slate", value: "#6c6658", role: "captions", token: "--color-slate" },
-  { name: "Line", value: "#ded8c9", role: "rules", token: "--color-line" },
-  { name: "Paper", value: "#f5f2ea", role: "page", token: "--color-paper" },
-  { name: "Card", value: "#fbf9f3", role: "surfaces", token: "--color-card" },
-  { name: "Clay", value: "#9a5a38", role: "United States", token: "--color-us" },
-  { name: "Teal", value: "#2e6a63", role: "South Africa", token: "--color-za" },
+  { name: "Ink", value: "#22201b", role: "primary text", token: "--color-ink" },
+  { name: "Slate", value: "#6c6658", role: "secondary text · captions", token: "--color-slate" },
+  { name: "Paper", value: "#f5f2ea", role: "page ground", token: "--color-paper" },
+  { name: "Clay", value: "#9a5a38", role: "United States material", token: "--color-us" },
+  { name: "Teal", value: "#2e6a63", role: "South African material", token: "--color-za" },
 ];
 
 const TYPE = [
-  { spec: "Newsreader 300 · 52 / 1.05", sample: "Their names, kept", style: { fontFamily: "var(--font-display)", fontWeight: 300, fontSize: "3.25rem", lineHeight: 1.04, letterSpacing: "-0.01em" } },
+  { spec: "Newsreader 300 · 52 / 1.05", sample: "I think you should leave", style: { fontFamily: "var(--font-display)", fontWeight: 300, fontSize: "3.25rem", lineHeight: 1.04, letterSpacing: "-0.01em" } },
   { spec: "Newsreader 400 · 34 / 1.1", sample: "South African Stories", style: { fontFamily: "var(--font-display)", fontWeight: 400, fontSize: "2.125rem", lineHeight: 1.1 } },
   { spec: "Newsreader 500 · 22 / 1.15", sample: "The week the trucks came", style: { fontFamily: "var(--font-display)", fontWeight: 500, fontSize: "1.375rem", lineHeight: 1.15 } },
   { spec: "Spectral 400 · 18 / 1.62 — body", sample: "The archive keeps the speaker's own words first, with a short note to place the account in its time and country.", style: { fontFamily: "var(--font-text)", fontWeight: 400, fontSize: "1.125rem", lineHeight: 1.62, maxWidth: "60ch" } },
@@ -35,7 +33,7 @@ export default function StyleGuide() {
         <h1>Style tile</h1>
         <p className={styles.lede}>
           A quiet, editorial system for an archive of Black women&#8217;s stories across America and
-          South Africa. Paper ground, one serif voice, two earth accents, wide margins.
+          South Africa.
         </p>
       </header>
 
@@ -48,6 +46,7 @@ export default function StyleGuide() {
               <span className={styles.swatchMeta}>
                 {s.value} · {s.role}
               </span>
+              <code className={styles.swatchToken}>{s.token}</code>
             </div>
           ))}
         </div>
@@ -72,9 +71,9 @@ export default function StyleGuide() {
         <StoryCard
           origin="za"
           region="South African Stories"
-          title="The week the trucks came"
+          title="I Think You Should Leave"
           byline="[Name] · [Town], Eastern Cape · interviewed [year]"
-          blurb="She was nineteen when the removals reached her street. She retraces the last days in [neighbourhood] — the furniture on the pavement, the neighbours who scattered, the church that held the baptism register for thirty years."
+          blurb="No, I don't know how to fucking drive. I don't know what any of this shit is, and I'm fucking scared."
         />
       </Section>
 

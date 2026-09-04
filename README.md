@@ -3,6 +3,7 @@
 
 - This website will have multiple components. 
     1. Landing page
+        - Intro about Sakina
     2. South African Stories
         - video linked in the page for each interview
         - short blurb about the interview
@@ -24,4 +25,6 @@
 - Follow up
     - What will this website be used for?
         - This will inform how the landing page should look like. It should answer "What problem is this website solving?"
+        - archival project 
     - Who's the audience?
+        - students, and scholars

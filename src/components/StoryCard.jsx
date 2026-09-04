@@ -1,5 +1,5 @@
 import Label from "./Label.jsx";
-import styles from "./StoryCard.module.css";
+import styles from "../styles/StoryCard.module.css";
 
 /**
  * One interview in a story grid: image, region kicker, title, byline, blurb, link.

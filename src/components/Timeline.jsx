@@ -1,4 +1,4 @@
-import styles from "./Timeline.module.css";
+import styles from "../styles/Timeline.module.css";
 
 /**
  * Vertical timeline: a centre rail running top-to-bottom, with TimelineRow

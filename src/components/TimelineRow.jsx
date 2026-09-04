@@ -1,5 +1,5 @@
 import Label from "./Label.jsx";
-import styles from "./TimelineRow.module.css";
+import styles from "../styles/TimelineRow.module.css";
 
 function Side({ data, side }) {
   const cls = `${styles.side} ${styles[side]}`;

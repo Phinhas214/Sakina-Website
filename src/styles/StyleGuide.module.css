@@ -57,6 +57,12 @@
   color: var(--color-slate);
 }
 
+.swatchToken {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  color: var(--color-slate);
+}
+
 .note {
   font-size: 0.875rem;
   line-height: var(--leading-normal);

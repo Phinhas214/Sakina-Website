@@ -1,4 +1,4 @@
-import styles from "./Label.module.css";
+import styles from "../styles/Label.module.css";
 
 const ACCENT = {
   slate: "var(--color-slate)",
