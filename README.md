@@ -28,3 +28,11 @@
         - archival project 
     - Who's the audience?
         - students, and scholars
+
+
+
+
+Next: 
+    1. Make About page responsive (mobile and desktop)
+    2. add humbergur menu toggle to navbar in mobile view
+    3. lower the project title in the home page
