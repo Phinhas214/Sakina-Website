@@ -1,18 +1,18 @@
-import { Routes, Route, Link } from "react-router-dom";
+import { Routes, Route } from "react-router-dom";
 import StyleGuide from "./pages/StyleGuide.jsx";
 import Navbar from "./components/Navbar.jsx";
-
-function Home() {
-  return (
-    <Navbar />
-  );
-}
+import About from "./pages/About.jsx";
+import Home from "./pages/Home.jsx";
 
 export default function App() {
   return (
-    <Routes>
-      <Route path="/" element={<Home />} />
-      <Route path="/style" element={<StyleGuide />} />
-    </Routes>
+    <>
+        <Navbar />
+        <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/style" element={<StyleGuide />} />
+        </Routes>
+    </>
   );
 }

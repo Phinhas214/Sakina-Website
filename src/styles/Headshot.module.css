@@ -1,0 +1,86 @@
+/* Headshot — centered profile block: portrait, name, title, affiliation, bio.
+   The composition (centred column, circular portrait as focal point, hairline
+   rules around the affiliation) follows the reference layout. Type, colour, and
+   rules stay on the Sakina system — Newsreader + Spectral, paper ground,
+   1px --color-line rules. */
+
+.headshot {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-md);
+  max-width: 46ch;
+  margin: 0 auto;
+  margin-top: calc(-2.5 * var(--space-xl));
+  padding: 0 var(--space-lg);
+}
+
+.photo {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--color-line);
+}
+
+.name {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: var(--text-h2);
+  line-height: var(--leading-snug);
+  color: var(--color-ink);
+}
+
+.title {
+  font-family: var(--font-text);
+  font-weight: 500;
+  font-size: var(--text-label);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  color: var(--color-slate);
+}
+
+/* Affiliation sits between two hairline rules, as on the reference. */
+.affiliation {
+  width: 100%;
+  margin-top: var(--space-2xs);
+  padding: var(--space-sm) 0;
+  border-top: var(--border);
+  border-bottom: var(--border);
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  color: var(--color-slate);
+}
+
+.bio {
+  margin-top: var(--space-2xs);
+  font-family: var(--font-text);
+  font-size: var(--text-body);
+  line-height: var(--leading-relaxed);
+  color: var(--color-ink-soft);
+  text-align: left;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-md);
+  font-family: var(--font-text);
+  font-size: var(--text-label);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+}
+
+@media (max-width: 640px) {
+  .headshot {
+    padding: var(--space-2xl) var(--space-md);
+  }
+
+  .photo {
+    width: 168px;
+    height: 168px;
+  }
+}
