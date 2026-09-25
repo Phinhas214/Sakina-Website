@@ -3,7 +3,7 @@
   flex-direction: column;
   gap: var(--space-sm);
   width: 100%;
-  max-width: 380px;
+  max-width: 480px;
   background: var(--color-card);
   border: var(--border);
   padding: 1rem;

@@ -3,6 +3,7 @@ import StyleGuide from "./pages/StyleGuide.jsx";
 import Navbar from "./components/Navbar.jsx";
 import About from "./pages/About.jsx";
 import Home from "./pages/Home.jsx";
+import SouthAfricanStories from "./pages/SouthAfricanStories.jsx";
 
 export default function App() {
   return (
@@ -11,6 +12,7 @@ export default function App() {
         <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
+            <Route path="/south-african-stories" element={<SouthAfricanStories />} />
             <Route path="/style" element={<StyleGuide />} />
         </Routes>
     </>
