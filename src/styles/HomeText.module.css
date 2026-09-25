@@ -2,7 +2,7 @@
 
 
 .title {
-    margin-top: var(--space-2xs);
+    margin-top: var(--space-xl);
     font-family: var(--font-text);
     font-weight: 100;
     font-size: var(--text-label);
