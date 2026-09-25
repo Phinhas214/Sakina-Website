@@ -1,9 +1,9 @@
-
+import homeText from "../styles/HomeText.module.css";
 
 export default function Home() {
     return (
-        <div>
-            <h1>“Dream with Our Eyes Wide Open”:  Uplift Narratives, Black Excellence and the Cost of Being “Born Free”</h1>
+        <div className={homeText.title}>
+            <h3>“Dream with Our Eyes Wide Open”:  Uplift Narratives, Black Excellence and the Cost of Being “Born Free”</h3>
         </div>  
     );
 }

@@ -11,7 +11,7 @@
   align-items: center;
   text-align: center;
   gap: var(--space-md);
-  max-width: 46ch;
+  max-width: 70ch;
   margin: 0 auto;
   margin-top: calc(-2.5 * var(--space-xl));
   padding: 0 var(--space-lg);
@@ -61,6 +61,8 @@
   line-height: var(--leading-relaxed);
   color: var(--color-ink-soft);
   text-align: left;
+  max-width: 70ch;
+  margin-inline: auto;
 }
 
 .links {
@@ -82,5 +84,9 @@
   .photo {
     width: 168px;
     height: 168px;
+  }
+
+  .bio {
+    max-width: 46ch;
   }
 }
