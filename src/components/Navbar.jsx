@@ -30,7 +30,7 @@ export default function Navbar() {
       <div className={styles.toggle}>
         <Hamburger toggled={isOpen} toggle={toggleMenu} size={18} />
       </div>
-      {/* <Hamburger className={styles.toggle} onClick={toggleMenu}/> */}
+      
       <ul className={`${styles.links} ${isOpen ? styles.linksOpen : ''}`} >
         {LINKS.map(({ to, label, end }) => (
           <li key={to}>
