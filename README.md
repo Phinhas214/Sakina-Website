@@ -3,7 +3,9 @@
 
 - This website will have multiple components. 
     1. Landing page
-        - Intro about Sakina
+        - Overview about the project
+    2. About page
+        - Intro on Sakina
     2. South African Stories
         - video linked in the page for each interview
         - short blurb about the interview
