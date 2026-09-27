@@ -16,6 +16,9 @@
   align-items: flex-end;
   padding: 0.75rem;
   overflow: hidden;
+  width: 100%;
+  border: 0;
+  cursor: pointer;
 }
 
 .image {
@@ -57,4 +60,16 @@
 .link {
   font-size: 0.875rem;
   align-self: flex-start;
+  background: none;
+  border: 0;
+  padding: 0;
+  font-family: inherit;
+  cursor: pointer;
+  color: var(--color-link);
+  border-bottom: 1px solid rgba(154, 90, 56, 0.35);
+}
+
+.link:hover {
+  color: var(--color-link-hover);
+  border-bottom-color: var(--color-link-hover);
 }
