@@ -1,6 +1,6 @@
 .row {
   display: grid;
-  grid-template-columns: 1fr auto 1fr;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   grid-template-areas: "us node za";
   align-items: start;
   column-gap: var(--space-lg);
@@ -62,7 +62,7 @@
   padding: 0 var(--space-2xs);
 }
 
-@media (max-width: 600px) {
+/* @media (max-width: 640px) {
   .row {
     grid-template-columns: auto 1fr;
     grid-template-areas:
@@ -86,4 +86,4 @@
     text-align: left;
     align-items: flex-start;
   }
-}
+} */
