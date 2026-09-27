@@ -35,6 +35,15 @@
 
 
 Next: 
-    1. Make About page responsive (mobile and desktop)
-    2. add humbergur menu toggle to navbar in mobile view
-    3. lower the project title in the home page
+    - Meeting with Sakina to talk about
+        1. Any revisions that Sakina would like to make. 
+        2. Access to the data needed for the portfolio
+            - interview videos
+            - titles and descriptions 
+            - Locations and year of the interview
+            - names of the interviewees 
+            - portrait photos of the interviewees if available
+            - historical timeline events with preferred citations 
+            - glossary data 
+        3. Preferred layout of the landing page
+        4. Preferred layout of the glossary page
