@@ -6,6 +6,7 @@ import Home from "./pages/Home.jsx";
 import SouthAfricanStories from "./pages/SouthAfricanStories.jsx";
 import AmericanStories from "./pages/AmericanStories.jsx";
 import HistoricalTimeline from "./pages/HistoricalTimeline.jsx";
+import Glossary from "./pages/Glossary.jsx";
 
 export default function App() {
   return (
@@ -17,6 +18,7 @@ export default function App() {
             <Route path="/south-african-stories" element={<SouthAfricanStories />} />
             <Route path="/american-stories" element={<AmericanStories />} />
             <Route path="/timeline" element={<HistoricalTimeline />} />
+            <Route path="/glossary" element={<Glossary />} />
             <Route path="/style" element={<StyleGuide />} />
         </Routes>
     </>
