@@ -14,7 +14,7 @@
   max-width: 70ch;
   margin: 0 auto;
   margin-top: calc(-2.5 * var(--space-xl));
-  padding: 0 var(--space-lg);
+  padding: var(--space-2xl) var(--space-lg);
 }
 
 .photo {
