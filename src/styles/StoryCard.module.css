@@ -6,7 +6,6 @@
   max-width: 480px;
   background: var(--color-card);
   border: var(--border);
-  border-top: 2px solid var(--accent);
   padding: 1rem;
 }
 
