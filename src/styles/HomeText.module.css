@@ -3,18 +3,36 @@
 
 .title {
     margin-top: var(--space-xl);
-    font-family: var(--font-text);
-    font-weight: var(--font-weight);
-    font-size: var(--text-label);
+    font-family: var(--font-serif);
+    font-weight: 600;
+    font-size: 30px;
     letter-spacing: var(--tracking-label);
     text-transform: uppercase;
     color: var(--color-slate);
     max-width: 90ch;
     margin-inline: auto;
+    text-align: center;
+}
+
+
+.subtitle {
+    font-family: var(--font-serif);
+    font-weight: 500;
+    font-size: 25px;
+    letter-spacing: var(--tracking-label);
+    color: var(--color-slate);
+    max-width: 90ch;
+    margin-inline: auto;
+    text-align: center;
 }
 
 @media (max-width: 640px) {
   .title {
-    max-width: 46ch;
+    max-width: 15ch;
+    font-size: 25px;
+  }
+  .subtitle {
+    max-width: 20ch;
+    font-size: 17px;
   }
 }
