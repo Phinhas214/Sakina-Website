@@ -1,4 +1,4 @@
-/* Base element styles — the paper-and-serif ground the app sits on. */
+/* Base element styles — the paper-and-Inter ground the app sits on. */
 
 *,
 *::before,
@@ -15,6 +15,7 @@ body {
   background: var(--color-paper);
   color: var(--color-ink);
   font-family: var(--font-text);
+  font-weight: var(--font-weight);
   font-size: var(--text-body);
   line-height: var(--leading-normal);
   -webkit-font-smoothing: antialiased;
@@ -26,13 +27,12 @@ h2,
 h3,
 h4 {
   font-family: var(--font-display);
-  font-weight: 400;
+  font-weight: var(--font-weight);
   margin: 0;
   color: var(--color-ink);
 }
 
 h1 {
-  font-weight: 300;
   font-size: var(--text-h1);
   line-height: var(--leading-tight);
   letter-spacing: var(--tracking-tight);
@@ -44,13 +44,18 @@ h2 {
 }
 
 h3 {
-  font-weight: 500;
   font-size: var(--text-h3);
   line-height: var(--leading-snug);
 }
 
 p {
   margin: 0;
+}
+
+/* Form controls do not inherit type by default. */
+button {
+  font-family: inherit;
+  font-weight: inherit;
 }
 
 a {

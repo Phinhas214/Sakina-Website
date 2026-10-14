@@ -1,6 +1,6 @@
 .label {
   font-family: var(--font-text);
-  font-weight: 500;
+  font-weight: var(--font-weight);
   font-size: var(--text-label);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;

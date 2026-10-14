@@ -4,7 +4,7 @@
 .title {
     margin-top: var(--space-xl);
     font-family: var(--font-text);
-    font-weight: 100;
+    font-weight: var(--font-weight);
     font-size: var(--text-label);
     letter-spacing: var(--tracking-label);
     text-transform: uppercase;

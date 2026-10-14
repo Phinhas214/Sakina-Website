@@ -10,10 +10,10 @@ const SWATCHES = [
 ];
 
 const TYPE = [
-  { spec: "Newsreader 300 · 52 / 1.05", sample: "I think you should leave", style: { fontFamily: "var(--font-display)", fontWeight: 300, fontSize: "3.25rem", lineHeight: 1.04, letterSpacing: "-0.01em" } },
-  { spec: "Newsreader 400 · 34 / 1.1", sample: "South African Stories", style: { fontFamily: "var(--font-display)", fontWeight: 400, fontSize: "2.125rem", lineHeight: 1.1 } },
-  { spec: "Newsreader 500 · 22 / 1.15", sample: "The week the trucks came", style: { fontFamily: "var(--font-display)", fontWeight: 500, fontSize: "1.375rem", lineHeight: 1.15 } },
-  { spec: "Spectral 400 · 18 / 1.62 — body", sample: "The archive keeps the speaker's own words first, with a short note to place the account in its time and country.", style: { fontFamily: "var(--font-text)", fontWeight: 400, fontSize: "1.125rem", lineHeight: 1.62, maxWidth: "60ch" } },
+  { spec: "Inter 300 · 52 / 1.05", sample: "I think you should leave", style: { fontFamily: "var(--font-sans)", fontWeight: "var(--font-weight)", fontSize: "3.25rem", lineHeight: 1.04, letterSpacing: "-0.01em" } },
+  { spec: "Inter 300 · 34 / 1.1", sample: "South African Stories", style: { fontFamily: "var(--font-sans)", fontWeight: "var(--font-weight)", fontSize: "2.125rem", lineHeight: 1.1 } },
+  { spec: "Inter 300 · 22 / 1.15", sample: "The week the trucks came", style: { fontFamily: "var(--font-sans)", fontWeight: "var(--font-weight)", fontSize: "1.375rem", lineHeight: 1.15 } },
+  { spec: "Inter 300 · 18 / 1.62 — body", sample: "The archive keeps the speaker's own words first, with a short note to place the account in its time and country.", style: { fontFamily: "var(--font-sans)", fontWeight: "var(--font-weight)", fontSize: "1.125rem", lineHeight: 1.62, maxWidth: "60ch" } },
 ];
 
 function Section({ kicker, children }) {
@@ -56,7 +56,7 @@ export default function StyleGuide() {
         </p>
       </Section>
 
-      <Section kicker="Typography — Newsreader (display) + Spectral (text)">
+      <Section kicker="Typography — Inter 300 for all text">
         <div className={styles.typeList}>
           {TYPE.map((t) => (
             <div key={t.spec} className={styles.typeRow}>

@@ -1,7 +1,7 @@
 /* Headshot — centered profile block: portrait, name, title, affiliation, bio.
    The composition (centred column, circular portrait as focal point, hairline
    rules around the affiliation) follows the reference layout. Type, colour, and
-   rules stay on the Sakina system — Newsreader + Spectral, paper ground,
+   rules stay on the Sakina system — Inter 300, paper ground,
    1px --color-line rules. */
 
 .headshot {
@@ -27,7 +27,7 @@
 
 .name {
   font-family: var(--font-display);
-  font-weight: 400;
+  font-weight: var(--font-weight);
   font-size: var(--text-h2);
   line-height: var(--leading-snug);
   color: var(--color-ink);
@@ -35,7 +35,7 @@
 
 .title {
   font-family: var(--font-text);
-  font-weight: 500;
+  font-weight: var(--font-weight);
   font-size: var(--text-label);
   letter-spacing: var(--tracking-label);
   text-transform: uppercase;
@@ -57,7 +57,7 @@
 .bio {
   margin-top: var(--space-2xs);
   font-family: var(--font-sans);
-  font-weight: 300;
+  font-weight: var(--font-weight);
   font-size: var(--text-body);
   line-height: var(--leading-relaxed);
   color: var(--color-ink-soft);

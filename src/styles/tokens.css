@@ -21,10 +21,12 @@
   --color-link-hover: var(--color-us-strong);
 
   /* --- Type ----------------------------------------------------------- */
-  --font-display: "Newsreader", Georgia, "Times New Roman", serif;
-  --font-text: "Spectral", Georgia, "Times New Roman", serif;
-  --font-sans: "Inter", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; /* long-form blocks */
+  /* One face and one weight for all text — Inter 300, set by the About bio. */
+  --font-sans: "Inter", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-display: var(--font-sans);
+  --font-text: var(--font-sans);
   --font-mono: ui-monospace, "SF Mono", Menlo, monospace;
+  --font-weight: 300;
 
   --text-label: 0.75rem; /* 12 — tracked caps */
   --text-sm: 0.8125rem; /* 13 — bylines, meta */
