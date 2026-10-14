@@ -38,7 +38,7 @@ Next:
     - Meeting with Sakina to talk about
         1. Any revisions that Sakina would like to make. 
             - Add historian above associate prof in about section [x]
-            - Add more colors []
+            - Add more colors [x]
             - put a static/interactive map that links back to the historical timeline 
             - Have a table at the end for each speaker and their "key search terms"
             - use san serif font for big block of text in about page and description.  

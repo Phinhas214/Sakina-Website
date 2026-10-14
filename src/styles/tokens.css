@@ -23,6 +23,7 @@
   /* --- Type ----------------------------------------------------------- */
   --font-display: "Newsreader", Georgia, "Times New Roman", serif;
   --font-text: "Spectral", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; /* long-form blocks */
   --font-mono: ui-monospace, "SF Mono", Menlo, monospace;
 
   --text-label: 0.75rem; /* 12 — tracked caps */

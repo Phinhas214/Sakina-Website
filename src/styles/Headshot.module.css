@@ -56,13 +56,15 @@
 
 .bio {
   margin-top: var(--space-2xs);
-  font-family: var(--font-text);
+  font-family: var(--font-sans);
+  font-weight: 300;
   font-size: var(--text-body);
   line-height: var(--leading-relaxed);
   color: var(--color-ink-soft);
   text-align: left;
   max-width: 70ch;
   margin-inline: auto;
+  white-space: pre-line;
 }
 
 .links {
