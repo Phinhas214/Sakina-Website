@@ -37,6 +37,11 @@
 Next: 
     - Meeting with Sakina to talk about
         1. Any revisions that Sakina would like to make. 
+            - Add historian above associate prof in about section [x]
+            - Add more colors []
+            - put a static/interactive map that links back to the historical timeline 
+            - Have a table at the end for each speaker and their "key search terms"
+            - use san serif font for big block of text in about page and description.  
         2. Access to the data needed for the portfolio
             - interview videos
             - titles and descriptions 
@@ -45,5 +50,15 @@ Next:
             - portrait photos of the interviewees if available
             - historical timeline events with preferred citations 
             - glossary data 
+            - Website/Project Logo
         3. Preferred layout of the landing page
+            - Project overview 
+            - Thank you and acknowledgement
         4. Preferred layout of the glossary page
+            - change page to resources
+            - google docs link to glossary text: https://docs.google.com/document/d/1MZnrsjXxP-XYaS_yMAqyFLmcZyIV_wgomgfoDYtpdWk/edit?tab=t.0 
+            - this resources page will have helpful links and a glossary section
+
+
+
+

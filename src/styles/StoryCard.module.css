@@ -6,12 +6,26 @@
   max-width: 480px;
   background: var(--color-card);
   border: var(--border);
+  border-top: 2px solid var(--accent);
   padding: 1rem;
+}
+
+/* One accent per card, chosen by origin — clay and teal never share a card. */
+.us {
+  --accent: var(--color-us);
+  --accent-strong: var(--color-us-strong);
+  --accent-rule: var(--color-us-rule);
+}
+
+.za {
+  --accent: var(--color-za);
+  --accent-strong: var(--color-za-strong);
+  --accent-rule: var(--color-za-rule);
 }
 
 .media {
   aspect-ratio: 4 / 5;
-  background: #d8cfbe;
+  background: var(--accent);
   display: flex;
   align-items: flex-end;
   padding: 0.75rem;
@@ -30,7 +44,7 @@
 .placeholder {
   font-style: italic;
   font-size: var(--text-label);
-  color: var(--color-slate);
+  color: var(--color-paper);
 }
 
 .body {
@@ -65,11 +79,11 @@
   padding: 0;
   font-family: inherit;
   cursor: pointer;
-  color: var(--color-link);
-  border-bottom: 1px solid rgba(154, 90, 56, 0.35);
+  color: var(--accent);
+  border-bottom: 1px solid var(--accent-rule);
 }
 
 .link:hover {
-  color: var(--color-link-hover);
-  border-bottom-color: var(--color-link-hover);
+  color: var(--accent-strong);
+  border-bottom-color: var(--accent-strong);
 }

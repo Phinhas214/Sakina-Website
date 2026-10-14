@@ -18,7 +18,7 @@ export default function StoryCard({
   const [open, setOpen] = useState(false);
 
   return (
-    <article className={styles.card}>
+    <article className={`${styles.card} ${styles[origin] ?? styles.za}`}>
       <button
         type="button"
         className={styles.media}

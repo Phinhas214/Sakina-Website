@@ -36,7 +36,10 @@ function Headshot() {
         className={headshot.photo}
       />
       <h1 className={headshot.name}>Dr. Sakina Hughes</h1>
-      <p className={headshot.title}>Associate Professor</p>
+      <p className={headshot.title}>
+        Historian <br/>
+        Associate Professor
+      </p>
       <p className={headshot.affiliation}>
         Ethnic Studies &middot; Santa Clara University
       </p>

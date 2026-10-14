@@ -12,7 +12,10 @@
   /* Accents carry meaning and never sit on the same element. */
   --color-us: #9a5a38; /* clay — United States material */
   --color-us-strong: #6f3f29; /* clay, hover / active */
+  --color-us-rule: rgba(154, 90, 56, 0.35); /* clay, link underline */
   --color-za: #2e6a63; /* teal — South African material */
+  --color-za-strong: #1f4a45; /* teal, hover / active */
+  --color-za-rule: rgba(46, 106, 99, 0.35); /* teal, link underline */
 
   --color-link: var(--color-us);
   --color-link-hover: var(--color-us-strong);

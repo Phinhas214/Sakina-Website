@@ -14,15 +14,23 @@
 }
 
 .us {
+  --accent: var(--color-us);
   grid-area: us;
   text-align: right;
   align-items: flex-end;
 }
 
 .za {
+  --accent: var(--color-za);
   grid-area: za;
   text-align: left;
   align-items: flex-start;
+}
+
+/* An event gets a short accent rule above it; empty sides stay bare. */
+.filled {
+  padding-top: var(--space-xs);
+  border-top: 2px solid var(--accent);
 }
 
 .event {
@@ -34,7 +42,7 @@
 
 .meta {
   font-size: var(--text-sm);
-  color: var(--color-slate);
+  color: var(--accent);
 }
 
 .node {
