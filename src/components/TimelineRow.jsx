@@ -5,7 +5,7 @@ function Side({ data, side }) {
   const cls = `${styles.side} ${styles[side]}`;
   if (!data) return <div className={cls} />;
   return (
-    <div className={`${cls} ${styles.filled}`}>
+    <div id={data.id} className={`${cls} ${styles.filled}`}>
       <Label accent={side}>{side === "us" ? "United States" : "South Africa"}</Label>
       <span className={styles.event}>{data.title}</span>
       {data.meta && <span className={styles.meta}>{data.meta}</span>}
@@ -14,7 +14,8 @@ function Side({ data, side }) {
 }
 
 /**
- * One year on the vertical timeline. `us` / `za` are `{ title, meta }` or null.
+ * One year on the vertical timeline. `us` / `za` are `{ id, title, meta }` or null;
+ * `id` makes the event a target for the map pins.
  * United States sits left of the centre rail, South Africa right.
  */
 export default function TimelineRow({ year, us = null, za = null }) {
