@@ -9,7 +9,7 @@ const LINKS = [
   { to: "/south-african-stories", label: "South African Stories" },
   { to: "/american-stories", label: "American Stories" },
   { to: "/timeline", label: "Historical Timeline" },
-  { to: "/glossary", label: "Glossary" },
+  { to: "/resources", label: "Resources" },
 ];
 
 /**

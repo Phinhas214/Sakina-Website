@@ -1,6 +1,6 @@
 
 
-export default function Glossary() {
+export default function Resources() {
     return (
         <h1>
             Work In Progress...
