@@ -1,6 +1,5 @@
 import { useRef, useState } from "react";
 import { geoAlbersUsa, geoMercator } from "d3-geo";
-import Label from "./Label.jsx";
 import styles from "../styles/TimelineMap.module.css";
 
 /*
@@ -84,11 +83,11 @@ export default function TimelineMap({ rows }) {
   }
 
   return (
-    <section className={styles.section} aria-labelledby="timeline-map-heading">
+    <section className={styles.section} aria-labelledby="Places on the timeline">
       <div className={styles.head}>
-        <Label as="h2" id="timeline-map-heading">
+        {/* <Label as="h2" id="timeline-map-heading">
           Places on the timeline
-        </Label>
+        </Label> */}
         <div className={styles.toggle} role="group" aria-label="Choose a map">
           {Object.entries(MAPS).map(([key, { label }]) => (
             <button
