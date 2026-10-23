@@ -7,15 +7,22 @@ function Side({ data, side }) {
   return (
     <div id={data.id} className={`${cls} ${styles.filled}`}>
       <Label accent={side}>{side === "us" ? "United States" : "South Africa"}</Label>
-      <span className={styles.event}>{data.title}</span>
+      {data.source ? (
+        <a href={data.source.url} target="_blank" rel="noopener noreferrer" className={styles.eventLink}>
+          <span className={styles.event}>{data.title}</span>
+        </a>
+      ) : (
+        <span className={styles.event}>{data.title}</span>
+      )}
       {data.meta && <span className={styles.meta}>{data.meta}</span>}
     </div>
   );
 }
 
 /**
- * One year on the vertical timeline. `us` / `za` are `{ id, title, meta }` or null;
- * `id` makes the event a target for the map pins.
+ * One year on the vertical timeline. `us` / `za` are `{ id, title, meta, source }` or
+ * null; `id` makes the event a target for the map pins, and `source` ({ name, url })
+ * turns the title into a link to the article the event is drawn from.
  * United States sits left of the centre rail, South Africa right.
  */
 export default function TimelineRow({ year, us = null, za = null }) {

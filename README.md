@@ -42,9 +42,14 @@ Next:
             - put a static/interactive map that links back to the historical timeline in the historical timeline page [x]
             - use san serif font for big block of text in about page and description. [x]
             - put interview data in data directory [x]
+            - change glossary page to resources [x]
             - upload ZA interviews []
             - each event in the historical timeline should have a link that takes you to the source used []
             - Have a table at the end in the resources page for each speaker and their "key search terms" []
+            - populate historical timeline data []
+            - populate actual interview data []
+            - Project overview []
+            - Thank you and acknowledgement []
         2. Access to the data needed for the portfolio
             - interview videos
             - titles and descriptions 

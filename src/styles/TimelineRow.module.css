@@ -64,9 +64,43 @@
   color: var(--color-ink);
 }
 
+/* Title + source line form one link to the source article. Text keeps its
+   colours; on hover the title underlines in the side's accent. */
+.eventLink,
+.eventLink:hover {
+  display: flex;
+  flex-direction: column;
+  align-items: inherit;
+  gap: var(--space-3xs);
+  border-bottom: 0;
+}
+
+.eventLink .event {
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.15s ease;
+}
+
+.eventLink:hover .event,
+.eventLink:focus-visible .event {
+  border-bottom-color: var(--accent);
+}
+
+.eventLink:hover .source {
+  color: var(--accent);
+}
+
 .meta {
   font-size: var(--text-sm);
   color: var(--accent);
+}
+
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 .node {
