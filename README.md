@@ -44,7 +44,7 @@ Next:
             - put interview data in data directory [x]
             - change glossary page to resources [x]
             - upload ZA interviews []
-            - each event in the historical timeline should have a link that takes you to the source used []
+            - each event in the historical timeline should have a link that takes you to the source used [x]
             - Have a table at the end in the resources page for each speaker and their "key search terms" []
             - populate historical timeline data []
             - populate actual interview data []

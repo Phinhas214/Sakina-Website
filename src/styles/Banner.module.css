@@ -1,9 +1,9 @@
 
 body { margin: 0 }
 
+/* Fills the width of the page frame's paper sheet. */
 .bannerContainer {
-  width: 100vw;
-  margin-left: calc(50% - 50vw);
+  width: 100%;
 }
 
 .bannerImage {

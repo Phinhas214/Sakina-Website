@@ -2,8 +2,8 @@
 
 :root {
   /* --- Colour --------------------------------------------------------- */
-  --color-paper: #f5f2ea; /* page ground */
-  --color-card: #fbf9f3; /* raised surfaces */
+  --color-paper: #F4EDE0; /* page ground */
+  --color-card: #F4EDE0; /* raised surfaces */
   --color-line: #ded8c9; /* rules, borders */
   --color-ink: #22201b; /* primary text */
   --color-slate: #6c6658; /* secondary text, captions */

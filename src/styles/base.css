@@ -28,6 +28,14 @@ body {
   text-rendering: optimizeLegibility;
 }
 
+/* App shell: navbar on top, the page frame fills the rest of the window. */
+.app {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
 h1,
 h2,
 h3,
