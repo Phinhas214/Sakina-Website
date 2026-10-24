@@ -47,6 +47,7 @@ Next:
             - each event in the historical timeline should have a link that takes you to the source used [x]
             - Thank you and acknowledgement [x]
             - Have a table at the end in the resources page for each speaker and their "key search terms" []
+            - Have footer for every page (not just the home page)
             - upload ZA interviews []
             - populate historical timeline data []
             - populate actual interview data []
