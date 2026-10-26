@@ -46,14 +46,13 @@ Next:
             - Project overview [x]
             - each event in the historical timeline should have a link that takes you to the source used [x]
             - Thank you and acknowledgement [x]
+            - upload ZA interviews [x]
             - Have a table at the end in the resources page for each speaker and their "key search terms" []
-            - Have footer for every page (not just the home page)
-            - upload ZA interviews []
-            - populate historical timeline data []
-            - populate actual interview data []
+            - Have footer for every page (not just the home page) []
+            - populate historical timeline data [] (just do what you can and leave the rest to revisions)
+            - populate actual interview data [] (just do what you can and leave the rest to revisions)
             
         2. Access to the data needed for the portfolio
-            - interview videos
             - titles and descriptions 
             - Locations and year of the interview
             - names of the interviewees 
@@ -61,13 +60,18 @@ Next:
             - historical timeline events with preferred citations 
             - glossary data 
             - Website/Project Logo
-        3. Preferred layout of the landing page
-            - Project overview 
-            - Thank you and acknowledgement 
-        4. Preferred layout of the glossary page
-            - change glossary page to resources 
-            - google docs link to glossary text: https://docs.google.com/document/d/1MZnrsjXxP-XYaS_yMAqyFLmcZyIV_wgomgfoDYtpdWk/edit?tab=t.0 
+        3. Preferred layout of the glossary page
             - this resources page will have helpful links and a glossary section
+        4. current data 
+            - google docs link to glossary text: https://docs.google.com/document/d/1MZnrsjXxP-XYaS_yMAqyFLmcZyIV_wgomgfoDYtpdWk/edit?tab=t.0 
+            - south africa interviews: https://www.youtube.com/playlist?list=PLRYm3mGzyimk
+            - United states interviews: 
+              - Zabaa: https://drive.google.com/drive/folders/10n01Gch2pDA-kROv2JPSvPWnyy1TbsVV
+              - Feven: https://drive.google.com/drive/folders/1kt-w7v39HgE4rkI816hHj21IIpZf6i7P
+            - Project explainer slides: https://mail.google.com/mail/u/0/#search/sakina/FMfcgzQhWxQkScqWspvSHqrKMPGNkLzh?projector=1&messagePartId=0.1
+            - Project JIAS application: https://docs.google.com/document/d/156UyNKNrBHk-uNEEjdrZD9lYlZOQz0-3lCX7Z1pnlak/edit?tab=t.0
+            - American poster call for interviews: https://docs.google.com/document/d/1IzJlWXm6hNKpRSUB6XsEg_bum78haEfP74WFjFHt5Gs/edit?tab=t.0
+
 
 
 
