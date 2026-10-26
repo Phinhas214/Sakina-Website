@@ -48,7 +48,7 @@ Next:
             - Thank you and acknowledgement [x]
             - upload ZA interviews [x]
             - Have a table at the end in the resources page for each speaker and their "key search terms" []
-            - Have footer for every page (not just the home page) []
+            - Have footer for every page (not just the home page) [x]
             - populate historical timeline data [] (just do what you can and leave the rest to revisions)
             - populate actual interview data [] (just do what you can and leave the rest to revisions)
             

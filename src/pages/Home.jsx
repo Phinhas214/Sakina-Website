@@ -132,8 +132,6 @@ export default function Home() {
                 </p>
                 <p className={styles.consent}>[Note on consent and how these stories may be used and cited.]</p>
             </section>
-
-            <footer className={styles.footer}>© 2026 Dr. Sakina Hughes</footer>
         </div>
     );
 }
