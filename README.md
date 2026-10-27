@@ -52,6 +52,7 @@ Next:
             - Have a table at the end in the resources page for each speaker and their "key search terms" [x]
             - populate historical timeline data [] (just do what you can and leave the rest to revisions)
             - populate actual interview data [] (just do what you can and leave the rest to revisions)
+            - popluate key search terms data []
             
         2. Access to the data needed for the portfolio
             - titles and descriptions 

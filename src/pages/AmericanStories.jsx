@@ -15,7 +15,6 @@ export default function AmericanStories() {
                         byline={interview.byline}
                         blurb={interview.blurb}
                         image={interview.image}
-                        imageAlt={interview.imageAlt}
                         videoId={interview.videoId}
                     />
                 )}

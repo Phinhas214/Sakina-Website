@@ -10,7 +10,6 @@ export default function StoryCard({
   byline,
   blurb,
   image,
-  imageAlt = "",
   videoId,
   href = "#",
   linkText = "Watch the interview",
@@ -25,7 +24,7 @@ export default function StoryCard({
         onClick={() => videoId && setOpen(true)}
       >
         {image ? (
-          <img src={image} alt={imageAlt} className={styles.image} />
+          <img src={image} className={styles.image} />
         ) : (
           <span className={styles.placeholder}>photograph</span>
         )}
