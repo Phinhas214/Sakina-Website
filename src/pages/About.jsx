@@ -39,7 +39,7 @@ function Headshot() {
   return (
     <section className={headshot.headshot}>
       <img
-        src="/sakina_hughes_pic.JPG"
+        src={`${import.meta.env.BASE_URL}sakina_hughes_pic.JPG`}
         alt="Dr. Sakina Hughes"
         className={headshot.photo}
       />
