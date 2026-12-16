@@ -10,7 +10,7 @@ import styles from "../styles/TimelineMap.module.css";
 const MAPS = {
   us: {
     label: "United States",
-    src: "/maps/us.svg",
+    src: `${import.meta.env.BASE_URL}maps/us.svg`,
     alt: "Outline map of the United States with the places on the timeline",
     width: 975,
     height: 610,
@@ -18,7 +18,7 @@ const MAPS = {
   },
   za: {
     label: "South Africa",
-    src: "/maps/za.svg",
+    src: `${import.meta.env.BASE_URL}maps/za.svg`,
     alt: "Outline map of South Africa with the places on the timeline",
     width: 900,
     height: 794,

@@ -27,7 +27,7 @@ function Banner() {
   return (
     <div className={banner.bannerContainer}>
       <img
-        src="/website_banner_image.jpg"
+        src={`${import.meta.env.BASE_URL}website_banner_image.jpg`}
         alt="Full width banner"
         className={banner.bannerImage}
       />

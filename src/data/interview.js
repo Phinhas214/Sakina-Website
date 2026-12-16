@@ -8,7 +8,7 @@ export const ZA_INTERVIEW = [
         title: "Learning to Say Hello",
         byline: "Andiswa Xali · Matatiele, Eastern Cape · 2026",
         blurb: "After facing linguistic exclusion and workplace discrimination Andiswa reflects on her journey from a rural Eastern Cape village to earning a psychology honours degree from Wits. She encourages young girls to pursue education and embrace available opportunities.",
-        image: "/Andeswa.jpg",
+        image: `${import.meta.env.BASE_URL}Andeswa.jpg`,
         videoId: "owI8ygSRwLs",
     },
     {
@@ -17,7 +17,7 @@ export const ZA_INTERVIEW = [
         title: "A Fire Fueled by Anger",
         byline: "Boniswa Matiza · Soweto, Johannesburg · 2026",
         blurb: "From becoming the first Black prefect at her school to building a career as a chartered accountant and board member, Boniswa reflects on overcoming discrimination and imposter syndrome. She hopes to teach her daughters the importance of healing.",
-        image: "/Boniswa.jpeg",
+        image: `${import.meta.env.BASE_URL}Boniswa.jpeg`,
         videoId: "YCx6idbJYAI",
     },
     {
@@ -26,7 +26,7 @@ export const ZA_INTERVIEW = [
         title: "Being African Anywhere",
         byline: "Kati · Soweto, Johannesburg · 2026",
         blurb: "Kati reflects on navigating racial and cultural divides between township and suburban life, confronting prejudice, and managing family expectations. She advocates for a world where Black people can exist authentically.",
-        image: "/Kati.jpeg",
+        image: `${import.meta.env.BASE_URL}Kati.jpeg`,
         videoId: "U0zrrMzPXww",
     },
     {
@@ -35,7 +35,7 @@ export const ZA_INTERVIEW = [
         title: "The Courage of My Convictions",
         byline: "Mahawti Molebatsi · Sharpeville · 2026",
         blurb: "From witnessing the aftermath of apartheid-era student protests to navigating corporate spaces, Mahawti reflects on challenging authority and standing firm in her convictions. Her advice is to believe in yourself and have the courage to speak up.",
-        image: "/Mahawti.jpeg",
+        image: `${import.meta.env.BASE_URL}Mahawti.jpeg`,
         videoId: "etT9BSKG5Gs",
     },
     {
@@ -44,7 +44,7 @@ export const ZA_INTERVIEW = [
         title: "I Cry, and Then I'm Done",
         byline: "Maria Matla · Katlehong, Gauteng · 2026",
         blurb: "Maria recounts her experiences of workplace humiliation and discrimination across various jobs while reflecting on the people who helped her along the way. She shares her ambitions to build a business and teach sign language, encouraging the next generation to pursue education.",
-        image: "/Maria.jpeg",
+        image: `${import.meta.env.BASE_URL}Maria.jpeg`,
         videoId: "_g84LhYZLMM",
     },
     {
@@ -53,7 +53,7 @@ export const ZA_INTERVIEW = [
         title: "Between Two Worlds",
         byline: "Rafeela Mokoena · Meadowlands, Soweto · 2026",
         blurb: "Rafeela reflects on navigating different cultural worlds, from her suburban childhood to returning to Soweto, and the pressure first-generation graduates face in professional spaces. She advocates for African languages to be embraced in schools and workplaces.",
-        image: "/Rafeela.jpeg",
+        image: `${import.meta.env.BASE_URL}Rafeela.jpeg`,
         videoId: "y2rKqrRuzLQ",
     },
     {
@@ -62,7 +62,7 @@ export const ZA_INTERVIEW = [
         title: "Thick Skin, Selective Hearing",
         byline: "Simiso · Johannesburg & the Vaal · 2026",
         blurb: "Simiso recounts confronting racism and unequal treatment during her education while finding the confidence to challenge discrimination. Now building an inclusive beauty brand, she encourages others to stay grounded in their purpose and practice selective hearing.",
-        image: "/Simiso.jpeg",
+        image: `${import.meta.env.BASE_URL}Simiso.jpeg`,
         videoId: "LK5PXB4QQrk",
     },
     {
@@ -71,7 +71,7 @@ export const ZA_INTERVIEW = [
         title: "Be Wild",
         byline: "Uni · Limpopo · 2026",
         blurb: "Growing up as a Black student in predominantly white schools, Uni challenged discrimination and school policies that marginalized her language and identity. Now an African literature scholar, she encourages others to embrace their authentic selves unapologetically.",
-        image: "/Uni.jpeg",
+        image: `${import.meta.env.BASE_URL}Uni.jpeg`,
         videoId: "jGV7CbZQf30",
     },
     {
@@ -80,7 +80,7 @@ export const ZA_INTERVIEW = [
         title: "Beads, Ancestors, and a Cum Laude",
         byline: "ZammaZulu · Johannesburg · 2026",
         blurb: "After graduating cum laude from culinary school, ZammaZulu reflects on confronting racism and embracing her spiritual calling through ancestral traditions. She encourages financial independence and developing a personal relationship with God.",
-        image: "/ZammaZulu.jpeg",
+        image: `${import.meta.env.BASE_URL}ZammaZulu.jpeg`,
         videoId: "eK-bZ-woIyw",
     },
    
@@ -95,7 +95,7 @@ export const US_INTERVIEW =  [
         title: "The Room Needs to Get Bigger",
         byline: "Chetina Guadalupe · California · 2026",
         blurb: "Raised in East Oakland, Chetina reflects on a Black-centered childhood school that taught her who she was, and on facing prejudice and not being believed in college. Now a marriage and family therapist, singer, and mother, she encourages young people to find validation within themselves and to keep their joy.",
-        image: "/chetina.jpg",
+        image: `${import.meta.env.BASE_URL}chetina.jpg`,
         videoId: "xXncKsDUam0",
     },
     {
@@ -104,7 +104,7 @@ export const US_INTERVIEW =  [
         title: "Creating My Own Space",
         byline: "Feven · Eritrea · 2026",
         blurb: "After moving from Eritrea to the United States in 2019, Feven reflects on learning to see herself as a Black woman in America, on finding comfort in books and anime, and on leaving her childhood faith. Now a biology student preparing for medicine, she encourages young people to stay curious, look for older Black women as mentors, and build a community where they can show up as themselves.",
-        image: "/feven.jpg",
+        image: `${import.meta.env.BASE_URL}feven.jpg`,
         videoId: "2dvPdH6irho",
     },
     {
@@ -113,7 +113,7 @@ export const US_INTERVIEW =  [
         title: "I Didn't Know I Needed It",
         byline: "Zabaa · Florida · 2026",
         blurb: "Raised in Miami by a Black American father and a Goan mother from Tanzania, Zabaa reflects on swimming competitively in mostly white spaces and finding her way into them. She describes how a BIPOC meditation community helped her trust what she knew to be true and speak it.",
-        image: "/zabaa.jpg",
+        image: `${import.meta.env.BASE_URL}zabaa.jpg`,
         videoId: "RKvUKjhNnYY",
     },
     {
@@ -122,7 +122,7 @@ export const US_INTERVIEW =  [
         title: "Divine Expression",
         byline: "Zabaa · Florida · 2026",
         blurb: "Zabaa continues to reflect on how sport gave her a trust in her body that helped her counter negative messages, and how it still supports her as a wheelchair user. She describes Black excellence as divine expression and encourages young girls to love, trust, and value themselves.",
-        image: "/zabaa.jpg",
+        image: `${import.meta.env.BASE_URL}zabaa.jpg`,
         videoId: "_xZMF-TO55A",
     },
 ]
