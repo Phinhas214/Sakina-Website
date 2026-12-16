@@ -53,6 +53,7 @@ Next:
             - populate historical timeline data [] (just do what you can and leave the rest to revisions)
             - populate actual interview data [] (just do what you can and leave the rest to revisions)
             - popluate key search terms data []
+            - change American to United States []
             
         2. Access to the data needed for the portfolio
             - titles and descriptions 

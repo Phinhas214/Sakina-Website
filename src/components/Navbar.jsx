@@ -7,7 +7,7 @@ const LINKS = [
   { to: "/", label: "Home", end: true },
   { to: "/about", label: "About", end: true },
   { to: "/south-african-stories", label: "South African Stories" },
-  { to: "/american-stories", label: "American Stories" },
+  { to: "/american-stories", label: "United States Stories" },
   { to: "/timeline", label: "Historical Timeline" },
   { to: "/resources", label: "Resources" },
 ];

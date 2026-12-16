@@ -128,9 +128,9 @@ export default function Home() {
                 </svg>
                 <h2 className={styles.heading}>With Thanks</h2>
                 <p className={styles.thanksText}>
-                    [Thank-you and acknowledgement from Sakina — to the women who shared their stories, their families and communities, and the people and institutions who supported the project.]
+                    [Thank-you and acknowledgement from Sakina goes here...]
                 </p>
-                <p className={styles.consent}>[Note on consent and how these stories may be used and cited.]</p>
+                {/* <p className={styles.consent}>[Note on consent and how these stories may be used and cited.]</p> */}
             </section>
         </div>
     );
